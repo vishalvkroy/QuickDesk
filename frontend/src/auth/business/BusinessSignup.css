@@ -1,0 +1,499 @@
+/* Dynamic Professional Styles for Business Signup */
+
+.auth-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #4f46e5, #9333ea);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #1f2937;
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 480px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  margin: 16px;
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.auth-logo {
+  font-size: 2em;
+  font-weight: 800;
+  margin: 0;
+  color: white;
+}
+
+.auth-card {
+  padding: 24px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.auth-card-header {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.auth-card-header h2 {
+  margin: 0 0 10px;
+  font-size: 1.75em;
+  color: #4f46e5;
+}
+
+.auth-card-header p {
+  margin: 0;
+  font-size: 1em;
+  color: #6b7280;
+}
+
+.error-message {
+  background: rgba(255, 0, 0, 0.1);
+  color: red;
+  padding: 10px;
+  border-radius: 6px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.business-signup-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.business-signup-header h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+}
+
+.business-signup-header p {
+  color: #6b7280;
+  font-size: 1rem;
+}
+
+.business-progress {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.business-progress::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #e5e7eb;
+  z-index: 1;
+}
+
+.business-progress-step {
+  background: white;
+  border: 2px solid #e5e7eb;
+  border-radius: 50%;
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.875rem;
+  font-weight: 600;
+  z-index: 2;
+  transition: all 0.3s ease;
+}
+
+.business-progress-step.active {
+  border-color: #3b82f6;
+  background: #3b82f6;
+  color: white;
+}
+
+.business-progress-step.completed {
+  border-color: #10b981;
+  background: #10b981;
+  color: white;
+}
+
+.business-form-section {
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.business-form-field {
+  margin-bottom: 1.5rem;
+}
+
+.business-form-field label {
+  display: block;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 0.5rem;
+}
+
+.business-form-field input,
+.business-form-field select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+.business-form-field input:focus,
+.business-form-field select:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.business-form-field input.error {
+  border-color: #ef4444;
+}
+
+.business-field-error {
+  color: #ef4444;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.business-form-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.business-btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  border: none;
+  font-size: 1rem;
+  flex: 1;
+}
+
+.business-btn-primary {
+  background: linear-gradient(135deg, #3b82f6 0%, #6366f1 100%);
+  color: white;
+}
+
+.business-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.3);
+}
+
+.business-btn-secondary {
+  background: white;
+  color: #6b7280;
+  border: 1px solid #d1d5db;
+}
+
+.business-btn-secondary:hover {
+  background: #f9fafb;
+  color: #374151;
+}
+
+.business-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.business-signup-footer {
+  text-align: center;
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+.business-signup-footer p {
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+.business-signup-footer a {
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.form-field {
+  margin-bottom: 20px;
+}
+
+.form-field label {
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.form-field input {
+  padding: 10px;
+  font-size: 1em;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-field input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+.form-field input.error {
+  border-color: red;
+}
+
+.field-error {
+  color: red;
+  font-size: 0.875em;
+  margin-top: 5px;
+}
+
+.primary-btn {
+  padding: 12px;
+  background-color: #4f46e5;
+  color: white;
+  font-size: 1em;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 5px 15px rgba(79, 70, 229, 0.3);
+}
+
+.primary-btn:hover {
+  background-color: #4338ca;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(79, 70, 229, 0.4);
+}
+
+.primary-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth-footer {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.auth-footer p {
+  margin: 0;
+  font-size: 0.9em;
+  color: #6b7280;
+}
+
+.auth-footer a {
+  color: #4f46e5;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.auth-footer a:hover {
+  color: #4338ca;
+}
+
+@media (max-width: 768px) {
+  .auth-container {
+    max-width: 100%;
+    padding: 16px;
+  }
+  .auth-card {
+    padding: 16px;
+  }
+  .primary-btn {
+    padding: 10px;
+  }
+}
+
+/* Success State */
+.business-success {
+  text-align: center;
+  padding: 2rem;
+}
+
+.business-success-icon {
+  width: 4rem;
+  height: 4rem;
+  background: #10b981;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+}
+
+.business-success h3 {
+  color: #1f2937;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.business-success p {
+  color: #6b7280;
+  margin-bottom: 2rem;
+}
+
+/* Responsive Design */
+/* Progress Steps */
+.progress-steps {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 16px 0;
+  margin-bottom: 24px;
+}
+
+.progress-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.step-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.progress-step.active .step-circle,
+.progress-step.completed .step-circle {
+  background: #6366f1;
+  color: white;
+}
+
+.step-label {
+  font-size: 12px;
+  color: #9ca3af;
+  text-align: center;
+}
+
+.progress-step.active .step-label {
+  color: #6366f1;
+  font-weight: 600;
+}
+
+/* Form Actions */
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.secondary-btn {
+  padding: 12px 20px;
+  background: #f3f4f6;
+  color: #6b7280;
+  font-size: 1em;
+  font-weight: 600;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.secondary-btn:hover {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.secondary-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Success State */
+.success-card {
+  text-align: center;
+}
+
+.success-content {
+  padding: 40px 20px;
+}
+
+.success-icon {
+  width: 80px;
+  height: 80px;
+  background: #10b981;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px;
+  color: white;
+}
+
+.success-content h2 {
+  color: #1f2937;
+  font-size: 1.75rem;
+  margin-bottom: 12px;
+}
+
+.success-content p {
+  color: #6b7280;
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
+
+@media (max-width: 640px) {
+  .business-signup-container {
+    padding: 1rem;
+  }
+  
+  .business-signup-card {
+    padding: 2rem;
+  }
+  
+  .form-actions {
+    flex-direction: column;
+  }
+  
+  .progress-steps {
+    justify-content: center;
+    gap: 1rem;
+  }
+}

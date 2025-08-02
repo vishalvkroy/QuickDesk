@@ -1,0 +1,301 @@
+/* NeuroDesk Professional Theme */
+:root {
+  /* Primary Brand Colors */
+  --neurodesk-primary: #0066ff;
+  --neurodesk-primary-dark: #0052cc;
+  --neurodesk-primary-light: #4d94ff;
+  --neurodesk-secondary: #03DAC6;
+  --neurodesk-accent: #6C63FF;
+  
+  /* Neutral Colors */
+  --neurodesk-white: #ffffff;
+  --neurodesk-gray-50: #f8fafc;
+  --neurodesk-gray-100: #f1f5f9;
+  --neurodesk-gray-200: #e2e8f0;
+  --neurodesk-gray-300: #cbd5e1;
+  --neurodesk-gray-400: #94a3b8;
+  --neurodesk-gray-500: #64748b;
+  --neurodesk-gray-600: #475569;
+  --neurodesk-gray-700: #334155;
+  --neurodesk-gray-800: #1e293b;
+  --neurodesk-gray-900: #0f172a;
+  
+  /* Status Colors */
+  --neurodesk-success: #10b981;
+  --neurodesk-warning: #f59e0b;
+  --neurodesk-error: #ef4444;
+  --neurodesk-info: #3b82f6;
+  
+  /* Gradients */
+  --neurodesk-gradient-primary: linear-gradient(135deg, #0066ff 0%, #6C63FF 100%);
+  --neurodesk-gradient-secondary: linear-gradient(135deg, #03DAC6 0%, #0066ff 100%);
+  --neurodesk-gradient-hero: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+  
+  /* Shadows */
+  --neurodesk-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --neurodesk-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  --neurodesk-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --neurodesk-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --neurodesk-shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  
+  /* Border Radius */
+  --neurodesk-radius-sm: 0.25rem;
+  --neurodesk-radius: 0.5rem;
+  --neurodesk-radius-md: 0.75rem;
+  --neurodesk-radius-lg: 1rem;
+  --neurodesk-radius-xl: 1.5rem;
+  
+  /* Typography */
+  --neurodesk-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --neurodesk-font-mono: 'JetBrains Mono', Consolas, 'Courier New', monospace;
+  
+  /* Spacing */
+  --neurodesk-space-1: 0.25rem;
+  --neurodesk-space-2: 0.5rem;
+  --neurodesk-space-3: 0.75rem;
+  --neurodesk-space-4: 1rem;
+  --neurodesk-space-5: 1.25rem;
+  --neurodesk-space-6: 1.5rem;
+  --neurodesk-space-8: 2rem;
+  --neurodesk-space-10: 2.5rem;
+  --neurodesk-space-12: 3rem;
+  --neurodesk-space-16: 4rem;
+  --neurodesk-space-20: 5rem;
+  --neurodesk-space-24: 6rem;
+  
+  /* Z-index */
+  --neurodesk-z-dropdown: 1000;
+  --neurodesk-z-sticky: 1020;
+  --neurodesk-z-fixed: 1030;
+  --neurodesk-z-modal-backdrop: 1040;
+  --neurodesk-z-modal: 1050;
+  --neurodesk-z-popover: 1060;
+  --neurodesk-z-tooltip: 1070;
+  --neurodesk-z-toast: 1080;
+}
+
+/* Global Styles */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--neurodesk-font-sans);
+  line-height: 1.6;
+  color: var(--neurodesk-gray-800);
+  background-color: var(--neurodesk-white);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Animation Classes */
+.neurodesk-fade-in {
+  animation: neurodeskFadeIn 0.6s ease-out forwards;
+}
+
+.neurodesk-slide-up {
+  animation: neurodeskSlideUp 0.8s ease-out forwards;
+}
+
+.neurodesk-scale-in {
+  animation: neurodeskScaleIn 0.5s ease-out forwards;
+}
+
+.neurodesk-bounce-in {
+  animation: neurodeskBounceIn 0.8s ease-out forwards;
+}
+
+@keyframes neurodeskFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes neurodeskSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes neurodeskScaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes neurodeskBounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Utility Classes */
+.neurodesk-gradient-text {
+  background: var(--neurodesk-gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.neurodesk-glass {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.neurodesk-button-primary {
+  background: var(--neurodesk-gradient-primary);
+  border: none;
+  border-radius: var(--neurodesk-radius);
+  color: white;
+  padding: var(--neurodesk-space-3) var(--neurodesk-space-6);
+  font-weight: 600;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  box-shadow: var(--neurodesk-shadow);
+}
+
+.neurodesk-button-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--neurodesk-shadow-lg);
+}
+
+.neurodesk-button-secondary {
+  background: var(--neurodesk-white);
+  border: 2px solid var(--neurodesk-primary);
+  border-radius: var(--neurodesk-radius);
+  color: var(--neurodesk-primary);
+  padding: var(--neurodesk-space-3) var(--neurodesk-space-6);
+  font-weight: 600;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.neurodesk-button-secondary:hover {
+  background: var(--neurodesk-primary);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: var(--neurodesk-shadow-lg);
+}
+
+.neurodesk-card {
+  background: var(--neurodesk-white);
+  border-radius: var(--neurodesk-radius-lg);
+  box-shadow: var(--neurodesk-shadow);
+  padding: var(--neurodesk-space-6);
+  transition: all 0.3s ease;
+}
+
+.neurodesk-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--neurodesk-shadow-xl);
+}
+
+/* Loading States */
+.neurodesk-skeleton {
+  background: linear-gradient(90deg, var(--neurodesk-gray-200) 25%, var(--neurodesk-gray-100) 50%, var(--neurodesk-gray-200) 75%);
+  background-size: 200% 100%;
+  animation: neurodeskSkeleton 1.5s infinite;
+  border-radius: var(--neurodesk-radius);
+}
+
+@keyframes neurodeskSkeleton {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .neurodesk-card {
+    padding: var(--neurodesk-space-4);
+  }
+  
+  .neurodesk-button-primary,
+  .neurodesk-button-secondary {
+    padding: var(--neurodesk-space-2) var(--neurodesk-space-4);
+    font-size: 0.875rem;
+  }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --neurodesk-white: #0f172a;
+    --neurodesk-gray-50: #1e293b;
+    --neurodesk-gray-100: #334155;
+    --neurodesk-gray-800: #f1f5f9;
+    --neurodesk-gray-900: #ffffff;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--neurodesk-gray-100);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--neurodesk-gray-400);
+  border-radius: var(--neurodesk-radius);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--neurodesk-gray-500);
+}
+
+/* Focus States */
+.neurodesk-focus:focus {
+  outline: 2px solid var(--neurodesk-primary);
+  outline-offset: 2px;
+}
+
+/* Interactive Elements */
+.neurodesk-interactive {
+  transition: all 0.2s ease;
+}
+
+.neurodesk-interactive:hover {
+  transform: scale(1.02);
+}
+
+.neurodesk-interactive:active {
+  transform: scale(0.98);
+}

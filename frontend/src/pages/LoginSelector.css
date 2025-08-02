@@ -1,0 +1,126 @@
+.login-selector-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.login-selector-container {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 600px;
+  text-align: center;
+}
+
+.selector-header {
+  margin-bottom: 40px;
+}
+
+.selector-logo {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #4c51bf;
+  margin-bottom: 10px;
+}
+
+.selector-header h2 {
+  font-size: 1.8rem;
+  color: #2d3748;
+  margin-bottom: 8px;
+}
+
+.selector-header p {
+  color: #718096;
+  font-size: 1rem;
+}
+
+.login-options {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.login-option-card {
+  flex: 1;
+  background: #f7fafc;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 30px 20px;
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.login-option-card:hover {
+  border-color: #4c51bf;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(76, 81, 191, 0.1);
+}
+
+.option-icon {
+  color: #4c51bf;
+  margin-bottom: 15px;
+}
+
+.login-option-card h3 {
+  font-size: 1.3rem;
+  color: #2d3748;
+  margin-bottom: 8px;
+}
+
+.login-option-card p {
+  color: #718096;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+.option-action {
+  color: #4c51bf;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.login-option-card:hover .option-action {
+  opacity: 1;
+}
+
+.selector-footer {
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.selector-footer p {
+  color: #718096;
+  font-size: 0.9rem;
+}
+
+.selector-footer a {
+  color: #4c51bf;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.selector-footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .login-options {
+    flex-direction: column;
+  }
+  
+  .login-selector-container {
+    padding: 30px 20px;
+  }
+  
+  .selector-logo {
+    font-size: 2rem;
+  }
+}
